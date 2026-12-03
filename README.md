@@ -64,7 +64,7 @@ Errors are clickable in the output panel — press **F4** to cycle through them 
 
 ## License
 
-MIT
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Running the syntax tests
 
